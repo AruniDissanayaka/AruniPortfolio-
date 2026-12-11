@@ -27,7 +27,7 @@ export const projects: Project[] = [
       "A digital platform built with modern web technologies, focusing on functionality, usability and a polished user experience.",
     context: "Developed during employment at Amez Cloud",
     technologies: ["React", "Next.js", "Supabase", "TypeScript"],
-    liveUrl: "https://searchplace.com",
+    liveUrl: "https://www.searchplacesl.com/",
 
   },
   {
@@ -42,7 +42,7 @@ export const projects: Project[] = [
       "A Sri lankan tour agency website built with a focus on user experience, responsive design and modern web development practices.",
     context: "Developed during employment at Amez Cloud",
     technologies: ["React", "Next.js", "Supabase"],
-    liveUrl: "https://manutours.com",
+    liveUrl: "https://www.manutourslk.com/",
 
   },
 

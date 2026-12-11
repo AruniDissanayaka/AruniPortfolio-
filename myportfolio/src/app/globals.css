@@ -1545,6 +1545,37 @@ section:not(.hero) {
 /* ================================
    APPLIED AI SECTION
 ================================ */
+/* AI Focus Cards - Mobile Responsive Fix */
+
+.ai-focus-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+  gap: 20px;
+}
+
+.ai-focus-card {
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ai-focus-card p {
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 768px) {
+  .ai-focus-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    width: 100%;
+  }
+
+  .ai-focus-card {
+    width: 100%;
+    max-width: 100%;
+  }
+}
 
 .ai-section {
   position: relative;
