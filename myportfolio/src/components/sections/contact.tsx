@@ -149,7 +149,7 @@ async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
         maxLength={100}
         required
       />
-    </div>
+    </div> 
 
     <div className="contact-field">
       <label htmlFor="contact-email">EMAIL ADDRESS</label>
