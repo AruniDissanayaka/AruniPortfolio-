@@ -104,7 +104,7 @@ export const credentialGroups: CredentialGroup[] = [
         title: "Higher National Diploma in Software Engineering",
         organisation: "Open University of Sri Lanka",
         period: "Dec 2023 – Present",
-        status: "As listed in CV",
+        status: "In progress",
         description:
           "A software engineering qualification designed around major computing fields and ACM/IEEE curriculum guidelines, with an emphasis on developing well-rounded software engineering skills.",
         details: [

@@ -2,8 +2,9 @@
 "use client";
 
 import { motion } from "motion/react";
-import { ArrowUpRight, Mail, MapPin } from "lucide-react";
+import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 import { useState } from "react";
+import { PiLinkedinLogo } from "react-icons/pi";
 
 export default function Contact() {
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -101,11 +102,43 @@ async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
             <div className="contact-details">
               <div className="contact-detail">
                 <div className="contact-detail-icon">
+                  <Phone size={19} />
+                </div>
+                <div>
+                  <span>PHONE</span>
+                  <p>+61 422 521 717</p>
+                </div>
+              </div>
+
+              <div className="contact-detail">
+                <div className="contact-detail-icon">
+                  <PiLinkedinLogo size={19} />
+                </div>
+                <div>
+                  <span>LINKEDIN</span>
+                  <p>
+                  <a
+                    href="https://www.linkedin.com/in/aruni/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onMouseEnter={(e) => (e.currentTarget.style.textDecoration = "underline")}
+                    onMouseLeave={(e) => (e.currentTarget.style.textDecoration = "none")}
+                  >
+                    Connect with me on LinkedIn.
+                  </a>
+                  </p>
+                </div>
+              </div>
+
+
+
+              <div className="contact-detail">
+                <div className="contact-detail-icon">
                   <Mail size={19} />
                 </div>
                 <div>
                   <span>EMAIL</span>
-                  <p>Send me an enquiry using the form.</p>
+                  <p>erandika01@gmail.com</p>
                 </div>
               </div>
 
@@ -149,7 +182,7 @@ async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
         maxLength={100}
         required
       />
-    </div>
+    </div> 
 
     <div className="contact-field">
       <label htmlFor="contact-email">EMAIL ADDRESS</label>
